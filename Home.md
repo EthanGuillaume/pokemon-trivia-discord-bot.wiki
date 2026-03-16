@@ -1,59 +1,39 @@
 Welcome to the pokemon-trivia-discord-bot wiki!
 
-# Use Case Diagram
+Use Case Diagram
+Actors
+Player - Discord user playing the game
+Discord Bot - System managing gameplay
+Pokemon Database - Stores Pokemon data
+User Database - Stores player statistics
+Use Cases
+UC1: Start Game
+Player types !start. Bot retrieves random Pokemon from database and displays silhouette.
 
-## Actors
-1. **Player** - Discord user playing the trivia game
-2. **Discord Bot** - Automated system managing gameplay
-3. **Pokemon Database** - Storage of Pokemon data
+UC2: Submit Guess
+Player types !guess [name]. Bot validates answer and provides feedback.
 
-## Use Cases
+UC3: Request Hint
+Player types !hint. Bot retrieves Pokemon characteristics and displays next hint (name length → color → type → generation).
 
-### UC1: Start Game
-**Actor:** Player  
-**Description:** Player initiates a new trivia game by typing !start command. System retrieves random Pokemon from database and displays silhouette.  
-**Preconditions:** Player is in Discord server with bot  
-**Postconditions:** Game state created, silhouette displayed  
+UC4: View Leaderboard
+Player types !leaderboard. Bot queries User Database and displays top 10 players plus requesting player's rank.
 
-### UC2: Submit Guess
-**Actor:** Player  
-**Description:** Player submits a Pokemon name guess using !guess command. System validates the guess against the correct answer.  
-**Preconditions:** Active game exists in channel  
-**Postconditions:** Feedback provided, points awarded if correct  
+UC5: Award Points
+Bot calculates points based on hints used and updates player's score in User Database.
 
-### UC3: Request Hint
-**Actor:** Player  
-**Description:** Player requests a hint during active game. System provides progressive hint (name length, type, color, generation).  
-**Preconditions:** Active game exists  
-**Postconditions:** Hint displayed, score penalty applied  
+UC6: Retrieve Pokemon Data
+Bot queries Pokemon Database for Pokemon information needed during gameplay.
 
-### UC4: View Leaderboard
-**Actor:** Player  
-**Description:** Player checks rankings by typing !leaderboard. System queries database and displays top 10 players plus user's rank.  
-**Preconditions:** At least one completed game  
-**Postconditions:** Leaderboard displayed  
+Relationships
+Mandatory dependencies:
 
-### UC5: Retrieve Pokemon Data
-**Actor:** Discord Bot  
-**Description:** Bot queries Pokemon database for random selection or specific Pokemon characteristics.  
-**Preconditions:** Database connection established  
-**Postconditions:** Pokemon data returned  
+Start Game requires Retrieve Pokemon Data (must get Pokemon to start)
+Submit Guess (when correct) triggers Award Points
+Optional actions:
 
-### UC6: Award Points
-**Actor:** Discord Bot  
-**Description:** Bot calculates and awards points based on correct guess and hints used.  
-**Preconditions:** Player guessed correctly  
-**Postconditions:** Score updated in database  
+Request Hint is optional during Submit Guess
+View Leaderboard is optional after Award Points
+Shared behavior:
 
-## Relationships
-
-### Includes
-- **Start Game** includes **Retrieve Pokemon Data** (must get Pokemon to start game)
-- **Submit Guess** includes **Award Points** (correct guess triggers point award)
-
-### Extends
-- **Request Hint** extends **Submit Guess** (optional action during gameplay)
-- **View Leaderboard** extends **Award Points** (player may check rankings after earning points)
-
-### Generalization
-- **Award Points** and **View Leaderboard** are specializations of "Database Operations" (both interact with user data storage)
+Award Points and Retrieve Pokemon Data both interact with databases
