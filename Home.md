@@ -22,8 +22,6 @@ Player types !leaderboard. Bot queries User Database and displays top 10 players
 UC5: Award Points
 Bot calculates points based on hints used and updates player's score in User Database.
 
-UC6: Retrieve Pokemon Data
-Bot queries Pokemon Database for Pokemon information needed during gameplay.
 
 Relationships
 Mandatory dependencies:
