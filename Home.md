@@ -6,21 +6,20 @@ Player - Discord user playing the game
 Discord Bot - System managing gameplay
 Pokemon Database - Stores Pokemon data
 User Database - Stores player statistics
-Use Cases
-UC1: Start Game
-Player types !start. Bot retrieves random Pokemon from database and displays silhouette.
 
-UC2: Submit Guess
-Player types !guess [name]. Bot validates answer and provides feedback.
+Use Cases:
+UC1: Submit Guess
+Player types !start to retrieve random silhouette and !guess [name]. Bot validates answer and provides feedback.
 
-UC3: Request Hint
+UC2: Request Hint
 Player types !hint. Bot retrieves Pokemon characteristics and displays next hint (name length → color → type → generation).
 
-UC4: View Leaderboard
+UC3: View Leaderboard
 Player types !leaderboard. Bot queries User Database and displays top 10 players plus requesting player's rank.
 
-UC5: Award Points
-Bot calculates points based on hints used and updates player's score in User Database.
+UC4: Difficulty Modes
+Users choose difficulty when starting games.
+
 
 
 Relationships
