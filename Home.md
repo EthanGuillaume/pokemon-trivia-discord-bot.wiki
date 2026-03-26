@@ -1,36 +1,59 @@
-Welcome to the pokemon-trivia-discord-bot wiki!
+# Welcome to the pokemon-trivia-discord-bot wiki!
 
-Use Case Diagram
-Actors
+## Use Case Diagram
+**Actors**
 Player - Discord user playing the game
 Discord Bot - System managing gameplay
 Pokemon Database - Stores Pokemon data
 User Database - Stores player statistics
 
-Use Cases:
-UC1: Submit Guess
-Player types !start to retrieve random silhouette and !guess [name]. Bot validates answer and provides feedback.
+## Features:
+* **Feature 1: Core Game Functionality (In Progress)**
+* Feature 2: Progressive Hint System
+* Feature 3: Leaderboard & Score Tracking
+* Feature 4: Difficulty Modes
 
-UC2: Request Hint
-Player types !hint. Bot retrieves Pokemon characteristics and displays next hint (name length → color → type → generation).
+## Current Storyboard (Feature 1)
+**User Story 1 – Casual Fan **
+**Feature 1: Core Game Functionality**
 
-UC3: View Leaderboard
-Player types !leaderboard. Bot queries User Database and displays top 10 players plus requesting player's rank.
+**Before (Without Feature):**
+Sarah is in a Pokemon Discord server but does not interact
+Conversations are too complex (competitive battling)
+She feels disconnected and considers leaving
+User Goal
+Find an easy and fun way to participate in the server
 
-UC4: Difficulty Modes
-Users choose difficulty when starting games.
+**After (With Feature)**
+Flow:
+Sarah types !start
+Bot displays a Pokemon silhouette
+Sarah types !guess Pikachu
+Bot responds “Correct!” and shows full image
+Sarah earns points and continues playing
+
+Interface & Inputs
+Interface: Discord chat
+Inputs: !start, !guess
+Outputs: Bot messages, images, score updates
+**Feedback Loop**
+User inputs command -> Bot responds -> User reacts -> Game continues / ends
+
+**Other use cases & storyboards:**
+https://github.com/EthanGuillaume/pokemon-trivia-discord-bot/issues
 
 
-
-Relationships
-Mandatory dependencies:
+## Relationships
+**Mandatory dependencies:**
 
 Start Game requires Retrieve Pokemon Data (must get Pokemon to start)
 Submit Guess (when correct) triggers Award Points
-Optional actions:
+
+**Optional actions:**
 
 Request Hint is optional during Submit Guess
 View Leaderboard is optional after Award Points
-Shared behavior:
+
+**Shared behavior:**
 
 Award Points and Retrieve Pokemon Data both interact with databases
