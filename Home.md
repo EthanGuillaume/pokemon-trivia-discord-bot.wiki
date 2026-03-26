@@ -1,5 +1,7 @@
 # Welcome to the pokemon-trivia-discord-bot wiki!
 
+The Pokémon Trivia Discord Bot provides members of the community with an engaging, entertaining, and social way to engage with each other. Users will be able to test their own knowledge of Pokémon or challenge their friends by attempting to guess Pokémon from a series of clues that are revealed over time. The bot will maintain a leaderboard to show overall top scorers for every user on the server, to provide a competitive element. The bot will be developed in Python using the discord.py library to manage communication between the bot and the Discord API, as well as to manage processing of user requests. The application logic will be deployed on a cloud-hosted or locally hosted (community) machine, depending on the requirements of the deployment. The bot will store user metrics and Pokémon data in a MySQL database, for persistent storage of this information. User metrics and Pokémon data will be updated and retrieved via structured SQL queries; this will provide very good performance and scalability as additional users join.
+
 ## Use Case Diagram
 **Actors**
 Player - Discord user playing the game
