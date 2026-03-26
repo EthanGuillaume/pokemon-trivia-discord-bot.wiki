@@ -16,7 +16,7 @@ User Database - Stores player statistics
 * Feature 4: Difficulty Modes
 
 ## Current Storyboard (Feature 1)
-**User Story 1 – Casual Fan **
+**User Story 1 – Casual Fan**
 **Feature 1: Core Game Functionality**
 
 **Before (Without Feature):**
