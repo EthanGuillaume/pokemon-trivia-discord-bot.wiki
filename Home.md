@@ -59,3 +59,13 @@ View Leaderboard is optional after Award Points
 **Shared behavior:**
 
 Award Points and Retrieve Pokemon Data both interact with databases
+
+
+Some of the challenges we faced when getting this MVP was the intial bot and discord setup as this just required really getting keys and profiles working. Another challenging aspect was finding where to pull images for Pokemon. Originally, we wanted to pull this from a database, however, for now we are pulling from a website. We might keep it this way, or create a database and populate it with what this website holds.
+
+
+**Implementation Summary:**
+Our bot.py file has our logic for setting up our discord bot and following the format rules that discord requires to setup functions for our first feature.
+
+**What's Next?**
+Working on feature 2 and 3 before our next sprint meeting where we implement leaderboards and difficulty levels.
