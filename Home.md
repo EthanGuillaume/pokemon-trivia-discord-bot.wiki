@@ -60,7 +60,7 @@ View Leaderboard is optional after Award Points
 
 Award Points and Retrieve Pokemon Data both interact with databases
 
-
+**Challenges**
 Some of the challenges we faced when getting this MVP was the intial bot and discord setup as this just required really getting keys and profiles working. Another challenging aspect was finding where to pull images for Pokemon. Originally, we wanted to pull this from a database, however, for now we are pulling from a website. We might keep it this way, or create a database and populate it with what this website holds.
 
 
