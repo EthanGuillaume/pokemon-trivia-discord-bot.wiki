@@ -69,3 +69,6 @@ Our bot.py file has our logic for setting up our discord bot and following the f
 
 **What's Next?**
 Working on feature 2 and 3 before our next sprint meeting where we implement leaderboards and difficulty levels.
+
+<img width="617" height="734" alt="image" src="https://github.com/user-attachments/assets/e3215148-b15c-48f6-af1d-94c61d53bcba" />
+
