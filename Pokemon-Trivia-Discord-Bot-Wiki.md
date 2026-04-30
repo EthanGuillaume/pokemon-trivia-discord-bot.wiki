@@ -149,6 +149,7 @@ The way these diagrams are ordered is 4 per feature. Which equates to about 4 pe
 * Daniel adapted and improved upon start and guess commands to be fully functional and compatible with all pokemon in the database. 
 
 Feature 1: Diagram 1 - Conceptual Class Diagram
+
 <img width="487" height="638" alt="image15" src="https://github.com/user-attachments/assets/508335d4-691c-40bc-bd7e-9444124dd4b3" />
 
 Feature 1: Diagram 2 - Detailed Class Diagram
@@ -167,13 +168,17 @@ From our testing, the code matches the diagrams in terms of the flow / architect
 * Ali reviewed Feature 2 diagrams in comparison to the implementation, and provided assistance on the improvement of the feature documentation. He also verified that the hint flow conformed to the layered architecture, and approved the final diagrams for this feature.
 
 Feature 2: Diagram 1 - Conceptual Class Diagram
+
 <img width="268" height="638" alt="image2" src="https://github.com/user-attachments/assets/fe74b205-0e70-4285-8f5a-a5a2cd65d280" />
 
 Feature 2: Diagram 2 - Detailed Class Diagram
+<img width="653" height="620" alt="image11" src="https://github.com/user-attachments/assets/b131c36d-4bc6-4f2c-95ce-035e895c353f" />
 
 Feature 2: Diagram 3 - Sequence Diagram 1 - Start game with 1 hint and guess correctly
+<img width="612" height="569" alt="image3" src="https://github.com/user-attachments/assets/4032c305-7d2d-473c-b8d0-53df5d1a373e" />
 
 Feature 2: Diagram 4 - Sequence Diagram 2 - Start game with all hints and guess incorrectly, end game
+<img width="612" height="763" alt="image10" src="https://github.com/user-attachments/assets/63a126c4-153e-4797-be8f-af359b50c397" />
 
 
 **Feature 3: Contributions (Ethan Guillaume: 5%, Ayden Nguyen 40%, Alyssa Nguyen 55%)**
