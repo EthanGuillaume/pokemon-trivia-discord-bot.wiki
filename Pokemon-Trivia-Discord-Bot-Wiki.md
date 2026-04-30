@@ -160,10 +160,21 @@ Feature 1: Diagram 3 - Sequence Diagram 1 - Start game and guess correctly
 Feature 1: Diagram 4 - Sequence Diagram 2 - Start game, guess incorrectly, end game.
 <img width="610" height="554" alt="image9" src="https://github.com/user-attachments/assets/ad98a830-966d-4228-aa84-e9b1b5a0f09e" />
 
+From our testing, the code matches the diagrams in terms of the flow / architecture. The only refactor we had to do was based on the original class diagrams where we just had to implement the classes, otherwise our logic did not really change, just organizing these into different layers is what changed.
 
 **Feature 2: Contributions (Ethan Guillaume: 80%, Ali Hussainy: 20%)**
 * Implemented progressive hint system with 5 hints. !hint will start to pull one of 5 characteristics from PokeAPI regarding each specific pokemon. Will start with color then move its way over to the number of letters in pokemon.
 * Ali reviewed Feature 2 diagrams in comparison to the implementation, and provided assistance on the improvement of the feature documentation. He also verified that the hint flow conformed to the layered architecture, and approved the final diagrams for this feature.
+
+Feature 2: Diagram 1 - Conceptual Class Diagram
+<img width="268" height="638" alt="image2" src="https://github.com/user-attachments/assets/fe74b205-0e70-4285-8f5a-a5a2cd65d280" />
+
+Feature 2: Diagram 2 - Detailed Class Diagram
+
+Feature 2: Diagram 3 - Sequence Diagram 1 - Start game with 1 hint and guess correctly
+
+Feature 2: Diagram 4 - Sequence Diagram 2 - Start game with all hints and guess incorrectly, end game
+
 
 **Feature 3: Contributions (Ethan Guillaume: 5%, Ayden Nguyen 40%, Alyssa Nguyen 55%)**
 * Ayden created placeholders for the leaderboard and set up the SQLite database. He also created a function to calculate their score
