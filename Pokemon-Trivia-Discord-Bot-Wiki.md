@@ -160,3 +160,13 @@ The way these diagrams are ordered is 4 per feature. Which equates to about 4 pe
 **Feature 4: Contributions (Ethan Guillaume 60%, Adyen Nguyen 40%)**
 * Ayden set up a framework for the score system, Ethan made small tweaks to it per difficulty.
 * Ethan added difficulty system for easy normal hard, where each difficulty is based on number of pokemon from API. Easy = Gen I, Medium = I-III, Hard = all of them.
+
+## Diagram Verification and Approval by Ali Hussainy:
+
+**Feature 1**: Approved by Ali Hussainy. I can validate that the diagrams accurately represent how the game begins, along with how the game flow of guessing, acquiring the Pokémon, generating silhouettes, and handling scores work.
+
+**Feature 2:** Approved by Ali Hussainy. I can validate that the diagrams accurately portray how the hint system works and how the hints are processed, as well as the interactions of the bot with the hint service, repository, and game state.
+
+**Feature 3:** Approved by Ali Hussainy. I can validate that the diagrams accurately represent how the leaderboard system works, how the top scores are stored in a database, along with their displayed format.
+
+**Feature 4:** Approved by Ali Hussainy. I can validate that the diagrams accurately represent how the difficulty system works, how scores are calculated according to different levels of difficulty, and how Pokémon are filtered by a level of difficulty.
