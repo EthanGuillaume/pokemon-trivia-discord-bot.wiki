@@ -115,6 +115,7 @@ ORIGINAL DIAGRAM:
 * Added LeaderboardService class with format_leaderboard()
 * Updated LeaderboardRepository.get_top_scores() to return a list of LeaderboardEntry objects instead of raw tuples
 * Refactored the !leaderboard command to call leaderboard_service.format_leaderboard() instead of building the embed inline, again supports separation of concerns and single responsibility principles.
+* We also changed high_score to total_score in our code because we accidentally made it score the personal best which was something that we forgot to communicate to each other so that was one small change.
 
 **Feature 4 (changed 4/27 & 4/29):**
 * Changed specs and how this is implemented. Originally wanted hard difficulty to be legendary pokemon only, but for complexity sake, we made it include every generation of pokemon. So we changed how each difficulty actually works to fit well with the pokemon api we are using. Also changed point scoring such that hard difficulty can award up to 200 points and easy can give 100. 
