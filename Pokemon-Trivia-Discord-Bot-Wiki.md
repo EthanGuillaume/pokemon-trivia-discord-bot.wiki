@@ -186,6 +186,22 @@ Feature 2: Diagram 4 - Sequence Diagram 2 - Start game with all hints and guess 
 * Alyssa implemented the leaderboard to display the username and points earned
 * Ethan helped with bug fixing and testing
 
+Feature 3: Diagram 1 - Conceptual Class Diagram
+
+<img width="268" height="638" alt="image5" src="https://github.com/user-attachments/assets/4d8c0653-a0a4-4217-be59-207c59415057" />
+
+Feature 3: Diagram 2 - Detailed Class Diagram
+<img width="943" height="583" alt="image14" src="https://github.com/user-attachments/assets/7f9b625a-6c64-4101-a8ba-3fedd56f1fef" />
+
+Feature 3: Diagram 3 - Sequence Diagram 1 - Start game, guess correctly, check leaderboard (in top 10)
+<img width="797" height="792" alt="image12" src="https://github.com/user-attachments/assets/d4298ac5-e328-4032-a696-454fd6d5ec4d" />
+
+*Switched from personal best to total score
+
+Feature 3: Diagram 4 - Sequence Diagram 2 - Check leaderboard (not in top 10)
+<img width="754" height="373" alt="image13" src="https://github.com/user-attachments/assets/1079e0a3-b3f4-4fe1-b7cb-dde69c3cae39" />
+
+
 **Feature 4: Contributions (Ethan Guillaume 60%, Adyen Nguyen 40%)**
 * Ayden set up a framework for the score system, Ethan made small tweaks to it per difficulty.
 * Ethan added difficulty system for easy normal hard, where each difficulty is based on number of pokemon from API. Easy = Gen I, Medium = I-III, Hard = all of them.
