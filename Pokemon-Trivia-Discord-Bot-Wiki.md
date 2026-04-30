@@ -145,3 +145,36 @@ The way these diagrams are ordered is 4 per feature. Which equates to about 4 pe
 **Feature 4: Contributions (Ethan Guillaume 60%, Adyen Nguyen 40%)**
 * Ayden set up a framework for the score system, Ethan made small tweaks to it per difficulty.
 * Ethan added difficulty system for easy normal hard, where each difficulty is based on number of pokemon from API. Easy = Gen I, Medium = I-III, Hard = all of them.
+
+Feature 1: Diagram 1 - Conceptual Class Diagram
+
+
+Feature 1: Diagram 2 - Detailed Class Diagram
+
+
+
+Feature 1: Diagram 3 - Sequence Diagram 1 - Start game and guess correctly
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Feature 1: Diagram 4 - Sequence Diagram 2 - Start game, guess incorrectly, end game.
+
+
+
+
+From our testing, the code matches the diagrams in terms of the flow / architecture. The only refactor we had to do was based on the original class diagrams where we just had to implement the classes, otherwise our logic did not really change, just organizing these into different layers is what changed.
