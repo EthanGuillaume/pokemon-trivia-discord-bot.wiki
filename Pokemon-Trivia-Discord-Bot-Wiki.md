@@ -140,9 +140,9 @@ ORIGINAL DIAGRAM:
 
 
 ## Contributions and Design Decisions [50 points]
-
-The way these diagrams are ordered is 4 per feature. Which equates to about 4 per active group member.
-1-4 features are listed here, with contributions from each member (percentage) and 4 diagrams per feature -  conceptual class diagram, detailed class diagram, 2 sequence diagrams.
+* Work was distributed by feature so that each active team member contributed to both the design and implementation of the system. For development purposes, each feature includes contribution percentages to show how work was divided when multiple team members collaborated on the same component.
+* The way these diagrams are ordered is 4 per feature. Which equates to about 4 per active group member.
+* 1-4 features are listed here, with contributions from each member (percentage) and 4 diagrams per feature -  conceptual class diagram, detailed class diagram, 2 sequence diagrams.
 
 **Feature 1: Contributions (Ethan Guillaume: 80%, Daniel Lee 20%)**
 * Setup discord bot / API. Implemented first MVP with start, guess, and end commands with silhouette based image guessing using the Poke API. Got baseline framework creating async bot calls in python.
@@ -207,6 +207,7 @@ Feature 3: Diagram 4 - Sequence Diagram 2 - Check leaderboard (not in top 10)
 * Ethan added difficulty system for easy normal hard, where each difficulty is based on number of pokemon from API. Easy = Gen I, Medium = I-III, Hard = all of them.
 
 Feature 4: Diagram 1 - Conceptual Class Diagram
+
 <img width="268" height="638" alt="image16" src="https://github.com/user-attachments/assets/840ba1a5-9ecf-48fe-b51e-f01ae7214d93" />
 
 
