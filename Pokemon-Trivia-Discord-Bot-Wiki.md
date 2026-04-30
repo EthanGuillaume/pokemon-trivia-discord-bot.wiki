@@ -170,3 +170,28 @@ The way these diagrams are ordered is 4 per feature. Which equates to about 4 pe
 **Feature 3:** Approved by Ali Hussainy. I can validate that the diagrams accurately represent how the leaderboard system works, how the top scores are stored in a database, along with their displayed format.
 
 **Feature 4:** Approved by Ali Hussainy. I can validate that the diagrams accurately represent how the difficulty system works, how scores are calculated according to different levels of difficulty, and how Pokémon are filtered by a level of difficulty.
+
+
+***
+
+## Software Reuse [10 points]
+
+https://www.youtube.com/watch?v=YD_N6Ffoojw
+* Used this video to understand how to setup Discord bot and bot commands coding structure. This was the ultimate framework for how we setup all of our code. All functions are async in order to follow the correct structure that the bot needs. It must follow this structure or else it doesn’t work.
+
+https://pillow.readthedocs.io/en/stable/
+* Used the Pillow (PIL) package in python to configure the image from PokeAPI to make it into a silhouette in Discord.
+
+https://docs.python.org/3/library/sqlite3.html
+* SQLite documentation used for our database setup / implementation.
+
+https://www.uml-diagrams.org/class-diagrams-overview.html
+* UML documentation website with examples on how to create class diagrams and we also used it to create the sequence diagrams.
+
+These above sources were learned. Our group decided not to reuse code from other groups.
+These sources alone were very useful as they helped set up the baseline of our entire app and we would not have been able to integrate without them.
+
+
+## In-Class Demo [30 points]
+
+Our Team will show the current MVP of The Pokémon Trivia Discord Bot in class and show examples of the main functionality we have built. The audience will see how to start a game, guess at The Pokémon Trivia Discord Bot, use the hint feature, view their position on the leaderboard, and change difficulty levels during the gameplay. Additionally, we will be presenting how we met our requirements, explained with design diagrams, what technologies were used, the status of our implementation, and challenges faced with restructuring the project and organizing it as a layered architecture.
