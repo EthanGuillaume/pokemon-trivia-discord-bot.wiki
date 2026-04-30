@@ -148,6 +148,8 @@ The way these diagrams are ordered is 4 per feature. Which equates to about 4 pe
 * Setup discord bot / API. Implemented first MVP with start, guess, and end commands with silhouette based image guessing using the Poke API. Got baseline framework creating async bot calls in python.
 * Daniel adapted and improved upon start and guess commands to be fully functional and compatible with all pokemon in the database. 
 
+<img width="487" height="638" alt="image15" src="https://github.com/user-attachments/assets/38da168f-a5ee-4fa3-8ade-4a0a41ddcc32" />
+
 **Feature 2: Contributions (Ethan Guillaume: 80%, Ali Hussainy: 20%)**
 * Implemented progressive hint system with 5 hints. !hint will start to pull one of 5 characteristics from PokeAPI regarding each specific pokemon. Will start with color then move its way over to the number of letters in pokemon.
 * Ali reviewed Feature 2 diagrams in comparison to the implementation, and provided assistance on the improvement of the feature documentation. He also verified that the hint flow conformed to the layered architecture, and approved the final diagrams for this feature.
