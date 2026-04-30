@@ -77,7 +77,7 @@ ORIGINAL DIAGRAM:
 ***
 
 
-Change log [5 points]
+## Change log [5 points]
 
 **Feature 1 (changed 4/28):**
 * After creating a detailed diagram for feature 1, I decided to implement the classes that best fit our code. Originally we did not really have class, just standalone functions. 
@@ -112,7 +112,8 @@ Change log [5 points]
 
 
 
-Technology used [5 points]
+## Technology used [5 points]
+
 **Python:** Python is primary coding language utilized for creating both our game and its bot functionality.
 **Discord:** Discord.py and Discord API were both utilized in order to create the bot command functions as well as allow users to interactively play the game via the Discord chat interface.
 **Mermaid (UML diagrams):** Mermaid was used in the creation of both our class diagram and sequence diagrams.
@@ -124,6 +125,7 @@ Technology used [5 points]
 
 
 ## Contributions and Design Decisions [50 points]
+
 The way these diagrams are ordered is 4 per feature. Which equates to about 4 per active group member.
 1-4 features are listed here, with contributions from each member (percentage) and 4 diagrams per feature -  conceptual class diagram, detailed class diagram, 2 sequence diagrams.
 
