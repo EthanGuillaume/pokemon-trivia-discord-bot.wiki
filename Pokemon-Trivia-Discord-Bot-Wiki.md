@@ -87,9 +87,11 @@ Change log [5 points]
 * Added LeaderboardRepository class to own all SQLite logic, moving it out of the bot commands
 * Removed all loose standalone functions so that they are replaced by class methods
 * Bot commands now only handle Discord UI - business logic and database access live in dedicated classes, applying Single Responsibility Principle and Separation of Concerns across UI, application, and persistence layers as the instructions wanted.
+
 **Feature 2 (n/a):**
 * No refactor needed for feature 2, relied on the same classes we refactored in feature 1.
 * Functionality is the exact same as listed in our wiki.
+
 **Feature 3 (changed 4/29):**
 * We originally wanted win rate percentage, number of games played, and show placement of users outside of top 10, but we decided to get rid of these to keep complexity a little lower.
 * Instead we just show the top 10 leaderboards of everyone on the server. If you are not in the top 10, you don’t show up in the leaderboard.
@@ -98,6 +100,7 @@ Change log [5 points]
 * Added LeaderboardService class with format_leaderboard()
 * Updated LeaderboardRepository.get_top_scores() to return a list of LeaderboardEntry objects instead of raw tuples
 * Refactored the !leaderboard command to call leaderboard_service.format_leaderboard() instead of building the embed inline, again supports separation of concerns and single responsibility principles.
+
 **Feature 4 (changed 4/27 & 4/29):**
 * Changed specs and how this is implemented. Originally wanted hard difficulty to be legendary pokemon only, but for complexity sake, we made it include every generation of pokemon. So we changed how each difficulty actually works to fit well with the pokemon api we are using. Also changed point scoring such that hard difficulty can award up to 200 points and easy can give 100. 
 * Added DifficultyService class with DIFFICULTY_RANGES and DIFFICULTY_BASE_SCORES as class attributes and calculate_score as a method within
