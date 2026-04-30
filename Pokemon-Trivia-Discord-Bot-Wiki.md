@@ -25,10 +25,10 @@ User Database - Stores player statistics
 
 
 ## Features:
-* **Feature 1: Core Game Functionality (In Progress)**
-* Feature 2: Progressive Hint System
-* Feature 3: Leaderboard & Score Tracking
-* Feature 4: Difficulty Modes
+* Feature 1: Core Game Functionality (Completed)
+* Feature 2: Progressive Hint System (Completed)
+* Feature 3: Leaderboard & Score Tracking (Completed)
+* Feature 4: Difficulty Modes (Completed)
 
 ## Current Storyboard (Feature 1)
 **User Story 1 – Casual Fan**
