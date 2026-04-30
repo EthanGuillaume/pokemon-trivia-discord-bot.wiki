@@ -80,30 +80,30 @@ ORIGINAL DIAGRAM:
 Change log [5 points]
 
 **Feature 1 (changed 4/28):**
-After creating a detailed diagram for feature 1, I decided to implement the classes that best fit our code. Originally we did not really have class, just standalone functions. 
-Added GameState class to store active game session data, replacing the plain dictionary
-Added HintService class to own build_hints() and pretty_text(), moving hint logic out of the command handlers
-Added PokemonRepository class to own all API calls and silhouette image building moving them out of !start
-Added LeaderboardRepository class to own all SQLite logic, moving it out of the bot commands
-Removed all loose standalone functions so that they are replaced by class methods
-Bot commands now only handle Discord UI - business logic and database access live in dedicated classes, applying Single Responsibility Principle and Separation of Concerns across UI, application, and persistence layers as the instructions wanted.
+* After creating a detailed diagram for feature 1, I decided to implement the classes that best fit our code. Originally we did not really have class, just standalone functions. 
+* Added GameState class to store active game session data, replacing the plain dictionary
+* Added HintService class to own build_hints() and pretty_text(), moving hint logic out of the command handlers
+* Added PokemonRepository class to own all API calls and silhouette image building moving them out of !start
+* Added LeaderboardRepository class to own all SQLite logic, moving it out of the bot commands
+* Removed all loose standalone functions so that they are replaced by class methods
+* Bot commands now only handle Discord UI - business logic and database access live in dedicated classes, applying Single Responsibility Principle and Separation of Concerns across UI, application, and persistence layers as the instructions wanted.
 **Feature 2 (n/a):**
-No refactor needed for feature 2, relied on the same classes we refactored in feature 1.
-Functionality is the exact same as listed in our wiki.
+* No refactor needed for feature 2, relied on the same classes we refactored in feature 1.
+* Functionality is the exact same as listed in our wiki.
 **Feature 3 (changed 4/29):**
-We originally wanted win rate percentage, number of games played, and show placement of users outside of top 10, but we decided to get rid of these to keep complexity a little lower.
-Instead we just show the top 10 leaderboards of everyone on the server. If you are not in the top 10, you don’t show up in the leaderboard.
-Again, after we created the detailed class diagram for our feature 3 based on what we wanted we added even more classes, similar to feature 1.
-Added LeaderboardEntry class to wrap raw database rows into a good object
-Added LeaderboardService class with format_leaderboard()
-Updated LeaderboardRepository.get_top_scores() to return a list of LeaderboardEntry objects instead of raw tuples
-Refactored the !leaderboard command to call leaderboard_service.format_leaderboard() instead of building the embed inline, again supports separation of concerns and single responsibility principles.
+* We originally wanted win rate percentage, number of games played, and show placement of users outside of top 10, but we decided to get rid of these to keep complexity a little lower.
+* Instead we just show the top 10 leaderboards of everyone on the server. If you are not in the top 10, you don’t show up in the leaderboard.
+* Again, after we created the detailed class diagram for our feature 3 based on what we wanted we added even more classes, similar to feature 1.
+* Added LeaderboardEntry class to wrap raw database rows into a good object
+* Added LeaderboardService class with format_leaderboard()
+* Updated LeaderboardRepository.get_top_scores() to return a list of LeaderboardEntry objects instead of raw tuples
+* Refactored the !leaderboard command to call leaderboard_service.format_leaderboard() instead of building the embed inline, again supports separation of concerns and single responsibility principles.
 **Feature 4 (changed 4/27 & 4/29):**
-Changed specs and how this is implemented. Originally wanted hard difficulty to be legendary pokemon only, but for complexity sake, we made it include every generation of pokemon. So we changed how each difficulty actually works to fit well with the pokemon api we are using. Also changed point scoring such that hard difficulty can award up to 200 points and easy can give 100. 
-Added DifficultyService class with DIFFICULTY_RANGES and DIFFICULTY_BASE_SCORES as class attributes and calculate_score as a method within
-Removed standalone calculate_score function
-Updated !start command to reference DifficultyService.DIFFICULTY_RANGES instead of the standalone dictionary. The class now stores everything difficulty related.
-Updated !guess command to call difficulty_service.calculate_score()
+* Changed specs and how this is implemented. Originally wanted hard difficulty to be legendary pokemon only, but for complexity sake, we made it include every generation of pokemon. So we changed how each difficulty actually works to fit well with the pokemon api we are using. Also changed point scoring such that hard difficulty can award up to 200 points and easy can give 100. 
+* Added DifficultyService class with DIFFICULTY_RANGES and DIFFICULTY_BASE_SCORES as class attributes and calculate_score as a method within
+* Removed standalone calculate_score function
+* Updated !start command to reference DifficultyService.DIFFICULTY_RANGES instead of the standalone dictionary. The class now stores everything difficulty related.
+* Updated !guess command to call difficulty_service.calculate_score()
 
 
 
@@ -120,23 +120,23 @@ Technology used [5 points]
 
 
 
-Contributions and Design Decisions [50 points]
+## Contributions and Design Decisions [50 points]
 The way these diagrams are ordered is 4 per feature. Which equates to about 4 per active group member.
 1-4 features are listed here, with contributions from each member (percentage) and 4 diagrams per feature -  conceptual class diagram, detailed class diagram, 2 sequence diagrams.
 
 **Feature 1: Contributions (Ethan Guillaume: 80%, Daniel Lee 20%)**
-Setup discord bot / API. Implemented first MVP with start, guess, and end commands with silhouette based image guessing using the Poke API. Got baseline framework creating async bot calls in python.
-Daniel adapted and improved upon start and guess commands to be fully functional and compatible with all pokemon in the database. 
+* Setup discord bot / API. Implemented first MVP with start, guess, and end commands with silhouette based image guessing using the Poke API. Got baseline framework creating async bot calls in python.
+* Daniel adapted and improved upon start and guess commands to be fully functional and compatible with all pokemon in the database. 
 
 **Feature 2: Contributions (Ethan Guillaume: 80%, Ali Hussainy: 20%)**
-Implemented progressive hint system with 5 hints. !hint will start to pull one of 5 characteristics from PokeAPI regarding each specific pokemon. Will start with color then move its way over to the number of letters in pokemon.
-Ali reviewed Feature 2 diagrams in comparison to the implementation, and provided assistance on the improvement of the feature documentation. He also verified that the hint flow conformed to the layered architecture, and approved the final diagrams for this feature.
+* Implemented progressive hint system with 5 hints. !hint will start to pull one of 5 characteristics from PokeAPI regarding each specific pokemon. Will start with color then move its way over to the number of letters in pokemon.
+* Ali reviewed Feature 2 diagrams in comparison to the implementation, and provided assistance on the improvement of the feature documentation. He also verified that the hint flow conformed to the layered architecture, and approved the final diagrams for this feature.
 
 **Feature 3: Contributions (Ethan Guillaume: 5%, Ayden Nguyen 40%, Alyssa Nguyen 55%)**
-Ayden created placeholders for the leaderboard and set up the SQLite database. He also created a function to calculate their score
-Alyssa implemented the leaderboard to display the username and points earned
-Ethan helped with bug fixing and testing
+* Ayden created placeholders for the leaderboard and set up the SQLite database. He also created a function to calculate their score
+* Alyssa implemented the leaderboard to display the username and points earned
+* Ethan helped with bug fixing and testing
 
 **Feature 4: Contributions (Ethan Guillaume 60%, Adyen Nguyen 40%)**
-Ayden set up a framework for the score system, Ethan made small tweaks to it per difficulty.
-Ethan added difficulty system for easy normal hard, where each difficulty is based on number of pokemon from API. Easy = Gen I, Medium = I-III, Hard = all of them.
+* Ayden set up a framework for the score system, Ethan made small tweaks to it per difficulty.
+* Ethan added difficulty system for easy normal hard, where each difficulty is based on number of pokemon from API. Easy = Gen I, Medium = I-III, Hard = all of them.
