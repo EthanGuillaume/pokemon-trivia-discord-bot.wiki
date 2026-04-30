@@ -148,7 +148,18 @@ The way these diagrams are ordered is 4 per feature. Which equates to about 4 pe
 * Setup discord bot / API. Implemented first MVP with start, guess, and end commands with silhouette based image guessing using the Poke API. Got baseline framework creating async bot calls in python.
 * Daniel adapted and improved upon start and guess commands to be fully functional and compatible with all pokemon in the database. 
 
-<img width="487" height="638" alt="image15" src="https://github.com/user-attachments/assets/38da168f-a5ee-4fa3-8ade-4a0a41ddcc32" />
+Feature 1: Diagram 1 - Conceptual Class Diagram
+<img width="487" height="638" alt="image15" src="https://github.com/user-attachments/assets/508335d4-691c-40bc-bd7e-9444124dd4b3" />
+
+Feature 1: Diagram 2 - Detailed Class Diagram
+<img width="647" height="519" alt="image8" src="https://github.com/user-attachments/assets/58c779e3-e0e9-4961-9557-a193c1357e88" />
+
+Feature 1: Diagram 3 - Sequence Diagram 1 - Start game and guess correctly
+<img width="724" height="554" alt="image1" src="https://github.com/user-attachments/assets/4db228d9-7792-458c-ba62-4d977049d9c0" />
+
+Feature 1: Diagram 4 - Sequence Diagram 2 - Start game, guess incorrectly, end game.
+<img width="610" height="554" alt="image9" src="https://github.com/user-attachments/assets/ad98a830-966d-4228-aa84-e9b1b5a0f09e" />
+
 
 **Feature 2: Contributions (Ethan Guillaume: 80%, Ali Hussainy: 20%)**
 * Implemented progressive hint system with 5 hints. !hint will start to pull one of 5 characteristics from PokeAPI regarding each specific pokemon. Will start with color then move its way over to the number of letters in pokemon.
