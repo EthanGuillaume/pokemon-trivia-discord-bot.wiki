@@ -206,6 +206,23 @@ Feature 3: Diagram 4 - Sequence Diagram 2 - Check leaderboard (not in top 10)
 * Ayden set up a framework for the score system, Ethan made small tweaks to it per difficulty.
 * Ethan added difficulty system for easy normal hard, where each difficulty is based on number of pokemon from API. Easy = Gen I, Medium = I-III, Hard = all of them.
 
+Feature 4: Diagram 1 - Conceptual Class Diagram
+<img width="268" height="638" alt="image16" src="https://github.com/user-attachments/assets/840ba1a5-9ecf-48fe-b51e-f01ae7214d93" />
+
+
+Feature 4: Diagram 2 - Detailed Class Diagram
+<img width="851" height="410" alt="image4" src="https://github.com/user-attachments/assets/a6a6abae-d16b-43f7-a590-53f32b7263a2" />
+
+
+Feature 4: Diagram 3 - Sequence Diagram 1 - Start game on medium difficulty, guess correctly.
+<img width="1999" height="1433" alt="image7" src="https://github.com/user-attachments/assets/50d785c0-0ab0-4f53-a3ac-e7d811863ba2" />
+
+* Replaced personal best with total score
+
+Feature 4: Diagram 4 - Sequence Diagram 2 - Start on hard difficulty, guess incorrectly, end game.
+<img width="759" height="638" alt="image6" src="https://github.com/user-attachments/assets/18888a8b-2035-4227-aa79-0c3dd929d06e" />
+
+
 ## Diagram Verification and Approval by Ali Hussainy:
 
 **Feature 1**: Approved by Ali Hussainy. I can validate that the diagrams accurately represent how the game begins, along with how the game flow of guessing, acquiring the Pokémon, generating silhouettes, and handling scores work.
