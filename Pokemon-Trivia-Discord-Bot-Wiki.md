@@ -9,6 +9,21 @@ Discord Bot - System managing gameplay
 Pokemon Database - Stores Pokemon data
 User Database - Stores player statistics
 
+## Architecture
+**User Layer: Discord commands / UI**
+* Interface where users can type commands. !start, !guess, !end, !help, etc.
+* Receives user input and sends info back - knows nothing about data fetch / storage.
+
+**Application Layer: Logic**
+* Includes GameState class (answer, guesses, hint_index, difficulty, etc…)
+* Builds hints and calculates scores.
+* Essential core logic to how the game actually operates.
+
+**Data Layer: User persistence**
+* LeaderboardRepository class to store user scores inside a server-wide leaderboard.
+* PokemonRepository fetches PokeAPI data as a source for the other layers to use.
+
+
 ## Features:
 * **Feature 1: Core Game Functionality (In Progress)**
 * Feature 2: Progressive Hint System
